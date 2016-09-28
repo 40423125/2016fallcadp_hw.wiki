@@ -19,4 +19,7 @@ git submodule add -b gh-pages https://github.com/40423125/2016fallcadp_hw
 7.在 40423125.github.io倉儲的左上角有一個 Create new file點進去
 新增40423125.github.io.index.html 就會有自己的網頁了
 
+8.進入 https://github.com/mdecourse/2016fallcadp/wiki 的上課筆記   
+下載繪圖軟體練習零件繪製: http://solvespace.com/bracket.pl
+
 ![](http://i.imgur.com/pubUMWx.jpg)
