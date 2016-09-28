@@ -1,5 +1,6 @@
 git submodule add -b gh-pages https://github.com/40423125/2016fallcadp_hw 
-2016.09.22 NOTE
+
+## 2016.09.22 NOTE
 1.先到 https://github.com/mdecourse 的 2016cadp 按 Fork
 
 2.在自己的github帳號創立一個 2016fallcadp_hw倉儲
